@@ -1,0 +1,78 @@
+role,skill_name,level
+Data Analyst,Excel,Basic
+Data Analyst,SQL,Basic
+Data Analyst,Statistics,Basic
+Data Analyst,Python,Intermediate
+Data Analyst,Pandas,Intermediate
+Data Analyst,Data Visualization,Intermediate
+Data Analyst,Power BI,Advanced
+Data Analyst,Tableau,Advanced
+
+Data Scientist,Python,Basic
+Data Scientist,Statistics,Basic
+Data Scientist,Data Cleaning,Basic
+Data Scientist,Machine Learning,Intermediate
+Data Scientist,Feature Engineering,Intermediate
+Data Scientist,Data Modeling,Intermediate
+Data Scientist,Deep Learning,Advanced
+Data Scientist,NLP,Advanced
+
+Data Engineer,SQL,Basic
+Data Engineer,Python,Basic
+Data Engineer,Data Warehousing,Basic
+Data Engineer,ETL,Intermediate
+Data Engineer,Data Pipeline,Intermediate
+Data Engineer,Spark,Intermediate
+Data Engineer,Hadoop,Advanced
+Data Engineer,Cloud,Advanced
+
+ML Engineer,Python,Basic
+ML Engineer,Statistics,Basic
+ML Engineer,Data Preprocessing,Basic
+ML Engineer,Scikit-learn,Intermediate
+ML Engineer,Model Evaluation,Intermediate
+ML Engineer,NLP,Intermediate
+ML Engineer,TensorFlow,Advanced
+ML Engineer,Model Deployment,Advanced
+
+AI Engineer,Python,Basic
+AI Engineer,Mathematics,Basic
+AI Engineer,Machine Learning,Intermediate
+AI Engineer,Neural Networks,Intermediate
+AI Engineer,NLP,Intermediate
+AI Engineer,Deep Learning,Advanced
+AI Engineer,Computer Vision,Advanced
+
+AIML Engineer,Python,Basic
+AIML Engineer,Statistics,Basic
+AIML Engineer,Machine Learning,Intermediate
+AIML Engineer,Deep Learning,Intermediate
+AIML Engineer,TensorFlow,Advanced
+AIML Engineer,PyTorch,Advanced
+
+Web Developer,HTML,Basic
+Web Developer,CSS,Basic
+Web Developer,JavaScript,Intermediate
+Web Developer,React,Intermediate
+Web Developer,Node.js,Advanced
+Web Developer,API Integration,Advanced
+
+Backend Developer,Python,Basic
+Backend Developer,Django,Intermediate
+Backend Developer,Flask,Intermediate
+Backend Developer,Database Management,Advanced
+Backend Developer,REST APIs,Advanced
+
+Full Stack Developer,HTML,Basic
+Full Stack Developer,CSS,Basic
+Full Stack Developer,JavaScript,Intermediate
+Full Stack Developer,React,Intermediate
+Full Stack Developer,Node.js,Advanced
+Full Stack Developer,MongoDB,Advanced
+
+Computer Engineer,Data Structures,Basic
+Computer Engineer,Algorithms,Basic
+Computer Engineer,Operating Systems,Intermediate
+Computer Engineer,Computer Networks,Intermediate
+Computer Engineer,Database Management,Advanced
+Computer Engineer,C++,Advanced
